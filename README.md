@@ -1,2 +1,2 @@
 # Mamma-Lupa
-AI ready Mamma
+AI ready Mamma Lupa
